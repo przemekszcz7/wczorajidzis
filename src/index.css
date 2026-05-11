@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-body: "Cormorant Garamond", serif;
+  
+  --color-vintage-bg: #fcf8f0;
+  --color-vintage-ink: #2d241d;
+  --color-vintage-accent: #8b4513;
+  --color-vintage-gold: #c5a059;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-vintage-bg text-vintage-ink;
+  }
+}
+
+.vintage-border {
+  border: 1px solid #c5a059;
+  position: relative;
+}
+
+.vintage-border::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  pointer-events: none;
+}
+
+.paper-texture {
+  background-image: url("https://www.transparenttextures.com/patterns/old-mathematics.png");
+}
